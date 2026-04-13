@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4aa"/>
+      <stop offset="100%" stop-color="#008b72"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#g)"/>
+  <!-- Veil "V" logo -->
+  <path d="M7 7L11 17L15.5 9.5L20 17L25 7" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Accent dots -->
+  <circle cx="25" cy="7" r="1.5" fill="#0d1117" opacity="0.6"/>
+  <circle cx="7" cy="7" r="1.5" fill="#0d1117" opacity="0.6"/>
+</svg>
